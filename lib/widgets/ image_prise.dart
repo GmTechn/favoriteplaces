@@ -62,11 +62,13 @@ class _ImagePriseState extends State<ImagePrise> {
             )
           : GestureDetector(
               onTap: _prendrePhoto,
-              child: Image.file(
-                _photoselectionne!,
-                width: double.infinity,
-                height: 250,
-                fit: BoxFit.cover,
+              child: ClipRRect(
+                borderRadius: BorderRadiusGeometry.circular(10),
+                child: Image.file(
+                  _photoselectionne!,
+                  width: double.infinity,
+                  fit: BoxFit.cover,
+                ),
               ),
             ),
     );

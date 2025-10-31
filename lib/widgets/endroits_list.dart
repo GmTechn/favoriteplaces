@@ -1,5 +1,3 @@
-import 'dart:io';
-
 import 'package:activitytwo/modele/endroit.dart';
 import 'package:activitytwo/vue/endroit_detail.dart';
 import 'package:flutter/material.dart';
@@ -32,6 +30,9 @@ class EndroitList extends StatelessWidget {
                             leading: CircleAvatar(
                               radius: 30,
                               backgroundColor: Colors.deepPurple.shade100,
+
+                              //for testing pusposes to see how image will
+                              //reflect , quand cette protion will be added
                               backgroundImage: AssetImage(
                                 'assets/images/default.jpg',
                               ),

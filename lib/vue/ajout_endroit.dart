@@ -1,5 +1,4 @@
 import 'dart:io';
-
 import 'package:activitytwo/widgets/%20image_prise.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
@@ -15,9 +14,9 @@ class AjoutEndroit extends ConsumerStatefulWidget {
 
 class _AjoutEndroitState extends ConsumerState<AjoutEndroit> {
   //creating a controller for the place name
-  TextEditingController _nomController = TextEditingController();
+  final TextEditingController _nomController = TextEditingController();
 
-  //file
+  //file to keep the image's path
   File? _imageSelectionnee;
 
   //method to add a new favorite place
@@ -51,11 +50,12 @@ class _AjoutEndroitState extends ConsumerState<AjoutEndroit> {
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
       ),
       body: Column(
-        // mainAxisAlignment: MainAxisAlignment.center,
         children: [
           SizedBox(height: 20),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 25.0),
+
+            //name textfield
             child: TextField(
               cursorColor: Colors.black,
               controller: _nomController,
@@ -80,7 +80,10 @@ class _AjoutEndroitState extends ConsumerState<AjoutEndroit> {
             ),
           ),
           SizedBox(height: 20),
-          //widget to display picture
+
+          //Container widget to display picture
+          //when it's been selected to have
+          //an idea of l'image qu'on a choisi
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 25.0),
             child: Container(
@@ -100,6 +103,8 @@ class _AjoutEndroitState extends ConsumerState<AjoutEndroit> {
 
           SizedBox(height: 40),
 
+          //button pour create les listiles
+          //a display sur la page principale
           ElevatedButton.icon(
             style: ElevatedButton.styleFrom(
               backgroundColor: Colors.deepPurple.shade300,
